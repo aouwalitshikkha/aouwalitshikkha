@@ -1,48 +1,62 @@
+<div align="center">
+
 # Abdul Aouwal
-### Search Systems Consultant | Technical SEO | WordPress & Python
 
-I help businesses understand and solve technical search visibility problems. My work focuses on how search engines discover, crawl, render, interpret, and index websites—and how content and site structures can be improved for traditional search and AI-driven discovery.
+### Search Systems Consultant · Technical SEO · WordPress & Python
 
-I have worked in independent SEO consultancy since 2015, combining technical SEO, search analysis, automation, and web development.
+**Making websites easier to discover, understand, and index.**
 
-**Website:** https://abdulaouwal.com
+[![Website](https://img.shields.io/badge/Website-abdulaouwal.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://abdulaouwal.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aouwalitshikkha/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aouwalitshikkha)
+
+</div>
 
 ---
 
-## What I Work On
+## About
 
-- Technical SEO audits and indexability diagnostics
-- Crawling, rendering, canonicalisation, robots directives, and sitemap analysis
-- Site architecture, internal linking, and content structure
-- Structured data and semantic search
-- JavaScript SEO and website performance diagnostics
-- Python-based SEO automation and data analysis
-- WordPress plugin development and technical troubleshooting
-- AI search visibility and crawler behaviour research
+I am an independent SEO consultant working at the intersection of **technical SEO, search systems, and web engineering**. Since 2015, I have helped businesses investigate search visibility challenges and understand how search engines discover, crawl, render, interpret, and index their websites.
+
+My approach combines technical analysis, structured problem-solving, and automation. I also build WordPress plugins and developer tools that address practical website and search-related problems.
+
+## Areas of Work
+
+| Area | Focus |
+|---|---|
+| **Technical SEO** | Technical audits, indexability, crawlability, rendering, canonicalisation, robots directives, and XML sitemaps |
+| **Search Architecture** | Site structure, internal linking, information architecture, and content relationships |
+| **Semantic Search** | Structured data, entity understanding, and content structure |
+| **JavaScript SEO** | Rendering diagnostics, resource accessibility, and performance investigation |
+| **SEO Automation** | Python-based analysis, data processing, and repeatable SEO workflows |
+| **WordPress Engineering** | Plugin development, troubleshooting, and technical integrations |
+| **AI Search Visibility** | Search visibility in AI-driven discovery and LLM crawler behaviour |
 
 ## Featured WordPress Plugins
 
 <table>
   <tr>
-    <td width="72" align="center" valign="middle">
-      <img src="https://ps.w.org/aouwal-static-site-export/assets/icon-256x256.png" width="48" height="48" alt="WordPress logo" />
+    <td width="84" align="center" valign="middle">
+      <a href="https://wordpress.org/plugins/aouwal-static-site-export/">
+        <img src="https://ps.w.org/aouwal-static-site-export/assets/icon-256x256.png" width="64" height="64" alt="Aouwal Static Site Export plugin icon" />
+      </a>
     </td>
-    <td valign="top">
-      <h3><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Aouwal Static Site Export</a></h3>
-      <p>A WordPress plugin for exporting a WordPress site as static files.</p>
-      <p><strong>Links:</strong> <a href="https://wordpress.org/plugins/aouwal-static-site-export/">WordPress Plugin Directory</a> · <a href="https://github.com/aouwalitshikkha/site-to-static">Source code</a></p>
-      <p><strong>Focus:</strong> Static site generation and deployment workflows.</p>
+    <td valign="middle">
+      <strong><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Aouwal Static Site Export</a></strong><br/>
+      Export WordPress websites as static files for deployment to static hosting environments.<br/>
+      <sub><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Plugin Directory</a> · <a href="https://github.com/aouwalitshikkha/site-to-static">Source code</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="middle">
-      <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress logo" />
+    <td width="84" align="center" valign="middle">
+      <a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">
+        <img src="https://cdn.simpleicons.org/wordpress/21759B" width="52" height="52" alt="WordPress logo" />
+      </a>
     </td>
-    <td valign="top">
-      <h3><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Aouwal 404 to 410 Maker</a></h3>
-      <p>A WordPress project focused on managing 404-to-410 responses for URLs that should be treated as permanently gone.</p>
-      <p><strong>Link:</strong> <a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">GitHub repository</a></p>
-      <p><strong>Focus:</strong> HTTP status handling and URL lifecycle management.</p>
+    <td valign="middle">
+      <strong><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Aouwal 404 to 410 Maker</a></strong><br/>
+      A WordPress plugin project for managing URLs that should return the HTTP 410 Gone status.<br/>
+      <sub><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Source code & documentation</a></sub>
     </td>
   </tr>
 </table>
@@ -51,68 +65,67 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 ### WordPress Presence API
 
-<p>
-  <a href="https://github.com/WordPress/presence-api/pull/1020"><strong>PR #1020 · Reset presence-hook state when the room changes</strong></a><br/>
-  <span><img src="https://img.shields.io/badge/Status-Merged-238636?style=flat-square" alt="Status: merged" /></span>
-  <br/><br/>
-  <span><img src="https://img.shields.io/badge/Date-23%20December%202026-0969DA?style=flat-square" alt="Merged on 23 December 2026" /></span>
-</p>
+**<a href="https://github.com/WordPress/presence-api/pull/1020">PR #1020 — Reset presence-hook state when the room changes</a>**
 
-Contributed a fix to ensure presence-hook state stays in sync with the active room.
+[![Merged](https://img.shields.io/badge/Status-Merged-238636?style=flat-square)](https://github.com/WordPress/presence-api/pull/1020)
+[![Merged date](https://img.shields.io/badge/Merged-23%20December%202026-0969DA?style=flat-square)](https://github.com/WordPress/presence-api/pull/1020)
 
-**The contribution**
-- Resets presence-hook state when the active room changes.
-- Keeps hook state associated with the correct room.
-- Prevents delayed responses from an earlier request from incorrectly affecting the newly selected room.
+Contributed a fix to keep presence-hook state aligned with the currently selected room.
+
+**Change summary**
+- Reset presence-hook state when the active room changes.
+- Keep hook state associated with the correct room.
+- Guard against delayed responses from a previous request affecting the newly selected room.
 
 <details>
-<summary><strong>Development workflow & verification</strong></summary>
+<summary><strong>Development workflow and verification details</strong></summary>
 
-I used AI-assisted development tools (OpenCode and DeepSeek) during the workflow, while personally reviewing the code and validating the relevant behaviour.
+AI-assisted tools (OpenCode and DeepSeek) were used during development. I reviewed the changes and manually validated the relevant behaviour.
 
 Local verification covered:
 - Delayed fetch responses
 - Switching between rooms
 - Navigation scenarios in the WordPress admin
 
-**Testing limitation:** The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable.
+**Test-suite limitation:** The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable.
 
-For the implementation and verification context, see the [pull request discussion](https://github.com/WordPress/presence-api/pull/1020).
+See the [pull request](https://github.com/WordPress/presence-api/pull/1020) for the implementation and discussion.
 
 </details>
 
----
+## Selected Projects & Resources
 
-## Technical Interests
+- [Technical SEO Checklist](https://github.com/aouwalitshikkha/techseo-checlist) — A structured reference for technical SEO checks and explanations.
+- [GitHub repositories](https://github.com/aouwalitshikkha?tab=repositories) — WordPress projects, SEO utilities, and development experiments.
+- [Personal website](https://abdulaouwal.com) — Consultancy, articles, case studies, and learning resources.
 
-- Search engine crawling and indexing systems
-- Technical SEO diagnostics and automation
-- WordPress internals, plugin architecture, and compatibility
-- Python tooling for SEO workflows
-- Rust for high-performance crawling and data processing
-- Search visibility across traditional and AI-powered discovery systems
+## Technology & Engineering Interests
 
-## Selected Work & Documentation
+- **SEO & Search:** Google Search systems, crawling, indexing, semantic search, and AI search visibility
+- **Languages:** Python, PHP, JavaScript, and Rust
+- **Platforms:** WordPress and Django
+- **Engineering:** API integrations, automation, web performance, and data processing
 
-- [Personal website and portfolio](https://abdulaouwal.com)
-- [Technical SEO Checklist](https://github.com/aouwalitshikkha/techseo-checlist)
-- [WordPress plugin development](https://github.com/aouwalitshikkha?tab=repositories)
+## Engineering Principles
 
-## How I Approach Engineering
+I prefer practical engineering grounded in evidence. My work is guided by:
 
-I aim to build tools that solve specific, verifiable problems. I value:
-- Clear problem definitions and reproducible bug reports
-- Maintainable code and security-conscious development
-- Practical testing and transparent documentation
-- Compatibility, accessibility, and user-focused workflows
-- Evidence-based claims rather than unsupported performance promises
+- **Reproducibility:** Define problems clearly and make behaviour verifiable.
+- **Maintainability:** Prefer understandable, modular solutions over unnecessary complexity.
+- **Testing:** Validate important behaviour and document testing limitations.
+- **Compatibility:** Consider accessibility, security, and real-world environments.
+- **Transparency:** Distinguish verified results from assumptions and work still in progress.
 
 ## Connect
 
-- Website: https://abdulaouwal.com
-- GitHub: https://github.com/aouwalitshikkha
-- LinkedIn: https://www.linkedin.com/in/aouwalitshikkha/
+For consultancy, technical discussions, or open-source collaboration:
+
+- **Website:** [abdulaouwal.com](https://abdulaouwal.com)
+- **LinkedIn:** [linkedin.com/in/aouwalitshikkha](https://www.linkedin.com/in/aouwalitshikkha/)
+- **GitHub:** [github.com/aouwalitshikkha](https://github.com/aouwalitshikkha)
 
 ---
 
-*Interested in technical SEO, WordPress engineering, search systems, and practical open-source collaboration.*
+<div align="center">
+  <sub>Technical SEO · Search Systems · WordPress Engineering · Python Automation</sub>
+</div>
