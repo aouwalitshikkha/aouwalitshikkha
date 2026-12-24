@@ -24,8 +24,8 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 <table>
   <tr>
-    <td width="72" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/WordPress/wordpress.org/main/assets/icon.svg" width="56" alt="WordPress icon" />
+    <td width="72" align="center" valign="middle">
+      <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress logo" />
     </td>
     <td valign="top">
       <h3><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Aouwal Static Site Export</a></h3>
@@ -35,8 +35,8 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
     </td>
   </tr>
   <tr>
-    <td width="72" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/WordPress/wordpress.org/main/assets/icon.svg" width="56" alt="WordPress icon" />
+    <td width="72" align="center" valign="middle">
+      <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress logo" />
     </td>
     <td valign="top">
       <h3><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Aouwal 404 to 410 Maker</a></h3>
