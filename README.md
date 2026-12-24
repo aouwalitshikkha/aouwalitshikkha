@@ -49,14 +49,14 @@ My approach combines technical analysis, structured problem-solving, and automat
   </tr>
   <tr>
     <td width="84" align="center" valign="middle">
-      <a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">
-        <img src="https://cdn.simpleicons.org/wordpress/21759B" width="52" height="52" alt="WordPress logo" />
+      <a href="https://wordpress.org/plugins/aouwal-404-to-410/">
+        <img src="https://ps.w.org/aouwal-404-to-410/assets/icon-256x256.png" width="52" height="52" alt="Aouwal 404 to 410 Maker plugin icon" />
       </a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Aouwal 404 to 410 Maker</a></strong><br/>
+      <strong><a href="https://wordpress.org/plugins/aouwal-404-to-410/">Aouwal 404 to 410 Maker</a></strong><br/>
       A WordPress plugin project for managing URLs that should return the HTTP 410 Gone status.<br/>
-      <sub><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Source code & documentation</a></sub>
+      <sub><a href="https://wordpress.org/plugins/aouwal-404-to-410/">Source code & documentation</a></sub>
     </td>
   </tr>
 </table>
