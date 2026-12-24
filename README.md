@@ -22,13 +22,30 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 ## Featured WordPress Plugins
 
-### [Aouwal Static Site Export](https://wordpress.org/plugins/aouwal-static-site-export/)
-A WordPress plugin for exporting a WordPress site as static files.
-- Source code: [GitHub repository](https://github.com/aouwalitshikkha/site-to-static)
-- Focus: static site generation and deployment workflows.
-
-### [Aouwal 404 to 410 Maker](https://github.com/aouwalitshikkha/aouwal-404-to-410-maker)
-A WordPress project focused on managing 404-to-410 responses for URLs that should be treated as permanently gone.
+<table>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/WordPress/wordpress.org/main/assets/icon.svg" width="56" alt="WordPress icon" />
+    </td>
+    <td valign="top">
+      <h3><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Aouwal Static Site Export</a></h3>
+      <p>A WordPress plugin for exporting a WordPress site as static files.</p>
+      <p><strong>Links:</strong> <a href="https://wordpress.org/plugins/aouwal-static-site-export/">WordPress Plugin Directory</a> · <a href="https://github.com/aouwalitshikkha/site-to-static">Source code</a></p>
+      <p><strong>Focus:</strong> Static site generation and deployment workflows.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/WordPress/wordpress.org/main/assets/icon.svg" width="56" alt="WordPress icon" />
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Aouwal 404 to 410 Maker</a></h3>
+      <p>A WordPress project focused on managing 404-to-410 responses for URLs that should be treated as permanently gone.</p>
+      <p><strong>Link:</strong> <a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">GitHub repository</a></p>
+      <p><strong>Focus:</strong> HTTP status handling and URL lifecycle management.</p>
+    </td>
+  </tr>
+</table>
 
 ## Open-Source Contributions
 
