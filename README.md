@@ -95,15 +95,26 @@ See the [pull request](https://github.com/WordPress/presence-api/pull/1020) for 
 
 ## Selected Projects & Resources
 
-- [Technical SEO Checklist](https://github.com/aouwalitshikkha/techseo-checlist) — A structured reference for technical SEO checks and explanations.
-- [GitHub repositories](https://github.com/aouwalitshikkha?tab=repositories) — WordPress projects, SEO utilities, and development experiments.
-- [Personal website](https://abdulaouwal.com) — Consultancy, articles, case studies, and learning resources.
+| Project | Description |
+|---|---|
+| [Technical SEO Checklist](https://github.com/aouwalitshikkha/techseo-checlist) | A structured reference for technical SEO checks and explanations. |
+| [GitHub Repositories](https://github.com/aouwalitshikkha?tab=repositories) | WordPress projects, SEO utilities, and development experiments. |
+| [Personal Website](https://abdulaouwal.com) | Consultancy, articles, case studies, and learning resources. |
 
 ## Technology & Engineering Interests
 
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
+[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
+
+</div>
+
 - **SEO & Search:** Google Search systems, crawling, indexing, semantic search, and AI search visibility
-- **Languages:** Python, PHP, JavaScript, and Rust
-- **Platforms:** WordPress and Django
 - **Engineering:** API integrations, automation, web performance, and data processing
 
 ## Engineering Principles
@@ -120,9 +131,13 @@ I prefer practical engineering grounded in evidence. My work is guided by:
 
 For consultancy, technical discussions, or open-source collaboration:
 
-- **Website:** [abdulaouwal.com](https://abdulaouwal.com)
-- **LinkedIn:** [linkedin.com/in/aouwalitshikkha](https://www.linkedin.com/in/aouwalitshikkha/)
-- **GitHub:** [github.com/aouwalitshikkha](https://github.com/aouwalitshikkha)
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-Visit%20Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdulaouwal.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aouwalitshikkha/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aouwalitshikkha)
+
+</div>
 
 ---
 
