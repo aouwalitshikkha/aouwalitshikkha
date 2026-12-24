@@ -63,6 +63,12 @@ My approach combines technical analysis, structured problem-solving, and automat
 
 ## Open-Source Contributions
 
+<div align="center">
+  <a href="https://wordpress.org/plugins/presence-api/">
+    <img src="https://ps.w.org/presence-api/assets/icon-256x256.png" width="72" height="72" alt="WordPress Presence API plugin icon" />
+  </a>
+</div>
+
 ### WordPress Presence API
 
 **<a href="https://github.com/WordPress/presence-api/pull/1020">PR #1020 — Reset presence-hook state when the room changes</a>**
