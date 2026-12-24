@@ -97,8 +97,6 @@ See the [pull request](https://github.com/WordPress/presence-api/pull/1020) for 
 
 | Project | Description |
 |---|---|
-| [Technical SEO Checklist](https://github.com/aouwalitshikkha/techseo-checlist) | A structured reference for technical SEO checks and explanations. |
-| [GitHub Repositories](https://github.com/aouwalitshikkha?tab=repositories) | WordPress projects, SEO utilities, and development experiments. |
 | [Personal Website](https://abdulaouwal.com) | Consultancy, articles, case studies, and learning resources. |
 
 ## Technology & Engineering Interests
