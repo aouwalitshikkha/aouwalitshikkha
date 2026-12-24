@@ -25,7 +25,7 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 <table>
   <tr>
     <td width="72" align="center" valign="middle">
-      <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress logo" />
+      <img src="https://ps.w.org/aouwal-static-site-export/assets/icon-256x256.png" width="48" height="48" alt="WordPress logo" />
     </td>
     <td valign="top">
       <h3><a href="https://wordpress.org/plugins/aouwal-static-site-export/">Aouwal Static Site Export</a></h3>
@@ -53,8 +53,9 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 <p>
   <a href="https://github.com/WordPress/presence-api/pull/1020"><strong>PR #1020 · Reset presence-hook state when the room changes</strong></a><br/>
-  <img src="https://img.shields.io/badge/PR-Merged-238636?style=flat-square" alt="Pull request merged" />
-  <img src="https://img.shields.io/badge/Merged-23%20Dec%202026-0969DA?style=flat-square" alt="Merged 23 December 2026" />
+  <span><img src="https://img.shields.io/badge/Status-Merged-238636?style=flat-square" alt="Status: merged" /></span>
+  <br/><br/>
+  <span><img src="https://img.shields.io/badge/Date-23%20December%202026-0969DA?style=flat-square" alt="Merged on 23 December 2026" /></span>
 </p>
 
 Contributed a fix to ensure presence-hook state stays in sync with the active room.
