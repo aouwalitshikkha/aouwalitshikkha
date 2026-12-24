@@ -56,7 +56,7 @@ My approach combines technical analysis, structured problem-solving, and automat
     <td valign="middle">
       <strong><a href="https://wordpress.org/plugins/aouwal-404-to-410/">Aouwal 404 to 410 Maker</a></strong><br/>
       A WordPress plugin project for managing URLs that should return the HTTP 410 Gone status.<br/>
-      <sub><a href="https://wordpress.org/plugins/aouwal-404-to-410/">Source code & documentation</a></sub>
+      <sub><a href="https://wordpress.org/plugins/aouwal-404-to-410/">Plugin Directory</a> · <a href="https://github.com/aouwalitshikkha/aouwal-404-to-410-maker">Source code</a></sub>
     </td>
   </tr>
 </table>
