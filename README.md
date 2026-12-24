@@ -76,8 +76,7 @@ I contribute fixes and improvements to open-source projects, with a focus on pra
       <strong><a href="https://github.com/WordPress/presence-api">WordPress Presence API</a></strong><br/>
       <sub>WordPress open-source project</sub><br/><br/>
       <strong><a href="https://github.com/WordPress/presence-api/pull/1020">PR #1020 · Reset presence-hook state when the room changes</a></strong><br/><br/>
-      <a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/PR-Merged-238636?style=flat-square&logo=github&logoColor=white" alt="Pull request merged" /></a><br/><br/>
-      <a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/Merged-23%20Dec%202026-0969DA?style=flat-square" alt="Merged 23 December 2026" /></a>
+      <a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/PR-Merged-238636?style=flat-square&logo=github&logoColor=white" alt="Pull request merged" /></a>&nbsp;&nbsp;<a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/Merged-23%20Dec%202026-0969DA?style=flat-square" alt="Merged 23 December 2026" /></a>
     </td>
   </tr>
 </table>
