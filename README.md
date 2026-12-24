@@ -49,22 +49,38 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 ## Open-Source Contributions
 
-### <a href="https://github.com/WordPress/presence-api/pull/1020">WordPress Presence API — PR #1020</a>
+### WordPress Presence API
 
-**<a href="https://github.com/WordPress/presence-api/pull/1020">Merged</a> · 23 December 2026**
+<p>
+  <a href="https://github.com/WordPress/presence-api/pull/1020"><strong>PR #1020 · Reset presence-hook state when the room changes</strong></a><br/>
+  <img src="https://img.shields.io/badge/PR-Merged-238636?style=flat-square" alt="Pull request merged" />
+  <img src="https://img.shields.io/badge/Merged-23%20Dec%202026-0969DA?style=flat-square" alt="Merged 23 December 2026" />
+</p>
 
-Contributed a fix for stale presence-hook state when a user switches rooms.
+Contributed a fix to ensure presence-hook state stays in sync with the active room.
 
-**What the change addresses**
+**The contribution**
 - Resets presence-hook state when the active room changes.
-- Keeps the hook's state associated with the correct room.
-- Prevents late responses from an earlier request from incorrectly affecting the newly selected room.
+- Keeps hook state associated with the correct room.
+- Prevents delayed responses from an earlier request from incorrectly affecting the newly selected room.
 
-**Development and verification**
+<details>
+<summary><strong>Development workflow & verification</strong></summary>
 
-I used an AI-assisted development workflow with OpenCode and DeepSeek, then personally reviewed the changes and tested the relevant behaviour. Local verification covered delayed fetch responses, room switching, and navigation scenarios in the WordPress admin.
+I used AI-assisted development tools (OpenCode and DeepSeek) during the workflow, while personally reviewing the code and validating the relevant behaviour.
 
-The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable. See the pull request for the implementation and verification details.
+Local verification covered:
+- Delayed fetch responses
+- Switching between rooms
+- Navigation scenarios in the WordPress admin
+
+**Testing limitation:** The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable.
+
+For the implementation and verification context, see the [pull request discussion](https://github.com/WordPress/presence-api/pull/1020).
+
+</details>
+
+---
 
 ## Technical Interests
 
