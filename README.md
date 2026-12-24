@@ -49,8 +49,22 @@ I have worked in independent SEO consultancy since 2015, combining technical SEO
 
 ## Open-Source Contributions
 
-- [WordPress Presence API — PR #1020](https://github.com/WordPress/presence-api/pull/1020): contributed a fix to reset presence-hook state when the room changes. The pull request was merged on 23 December 2026.
-- I use AI-assisted development tools as part of my workflow, while reviewing changes and validating behaviour myself. Test coverage and verification details are documented with the relevant project or pull request.
+### <a href="https://github.com/WordPress/presence-api/pull/1020">WordPress Presence API — PR #1020</a>
+
+**<a href="https://github.com/WordPress/presence-api/pull/1020">Merged</a> · 23 December 2026**
+
+Contributed a fix for stale presence-hook state when a user switches rooms.
+
+**What the change addresses**
+- Resets presence-hook state when the active room changes.
+- Keeps the hook's state associated with the correct room.
+- Prevents late responses from an earlier request from incorrectly affecting the newly selected room.
+
+**Development and verification**
+
+I used an AI-assisted development workflow with OpenCode and DeepSeek, then personally reviewed the changes and tested the relevant behaviour. Local verification covered delayed fetch responses, room switching, and navigation scenarios in the WordPress admin.
+
+The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable. See the pull request for the implementation and verification details.
 
 ## Technical Interests
 
