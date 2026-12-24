@@ -63,39 +63,50 @@ My approach combines technical analysis, structured problem-solving, and automat
 
 ## Open-Source Contributions
 
-<div align="center">
-  <a href="https://wordpress.org/plugins/presence-api/">
-    <img src="https://ps.w.org/presence-api/assets/icon-256x256.png" width="72" height="72" alt="WordPress Presence API plugin icon" />
-  </a>
-</div>
+I contribute fixes and improvements to open-source projects, with a focus on practical behaviour, reliability, and maintainability.
 
-### WordPress Presence API
+<table>
+  <tr>
+    <td width="88" align="center" valign="top">
+      <a href="https://wordpress.org/plugins/presence-api/">
+        <img src="https://ps.w.org/presence-api/assets/icon-256x256.png" width="64" height="64" alt="WordPress Presence API plugin icon" />
+      </a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/WordPress/presence-api">WordPress Presence API</a></strong><br/>
+      <sub>WordPress open-source project</sub><br/><br/>
+      <strong><a href="https://github.com/WordPress/presence-api/pull/1020">PR #1020 · Reset presence-hook state when the room changes</a></strong><br/>
+      <a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/PR-Merged-238636?style=flat-square&logo=github&logoColor=white" alt="Pull request merged" /></a>
+      <a href="https://github.com/WordPress/presence-api/pull/1020"><img src="https://img.shields.io/badge/Merged-23%20Dec%202026-0969DA?style=flat-square" alt="Merged 23 December 2026" /></a>
+    </td>
+  </tr>
+</table>
 
-**<a href="https://github.com/WordPress/presence-api/pull/1020">PR #1020 — Reset presence-hook state when the room changes</a>**
+**Contribution**
 
-[![Merged](https://img.shields.io/badge/Status-Merged-238636?style=flat-square)](https://github.com/WordPress/presence-api/pull/1020)
-[![Merged date](https://img.shields.io/badge/Merged-23%20December%202026-0969DA?style=flat-square)](https://github.com/WordPress/presence-api/pull/1020)
+Resolved a state-management issue so the presence hook stays in sync with the currently selected room.
 
-Contributed a fix to keep presence-hook state aligned with the currently selected room.
-
-**Change summary**
-- Reset presence-hook state when the active room changes.
-- Keep hook state associated with the correct room.
-- Guard against delayed responses from a previous request affecting the newly selected room.
+- Resets hook state when the active room changes.
+- Keeps presence data associated with the correct room.
+- Prevents delayed responses from a previous room request from affecting the newly selected room.
 
 <details>
-<summary><strong>Development workflow and verification details</strong></summary>
+<summary><strong>Implementation and testing notes</strong></summary>
 
-AI-assisted tools (OpenCode and DeepSeek) were used during development. I reviewed the changes and manually validated the relevant behaviour.
+**Development workflow**
+- Used OpenCode and DeepSeek as AI-assisted development tools.
+- Reviewed the proposed changes and manually validated the relevant behaviour.
 
-Local verification covered:
+**Local verification**
 - Delayed fetch responses
 - Switching between rooms
 - Navigation scenarios in the WordPress admin
 
-**Test-suite limitation:** The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required wp-env environment was unavailable.
+**Testing limitation**
 
-See the [pull request](https://github.com/WordPress/presence-api/pull/1020) for the implementation and discussion.
+The full Docker-based PHPUnit, multisite, and Playwright test suites were not run because the required `wp-env` environment was unavailable.
+
+<a href="https://github.com/WordPress/presence-api/pull/1020">View pull request and review discussion →</a>
 
 </details>
 
